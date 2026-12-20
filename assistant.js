@@ -116,7 +116,8 @@
   form.appendChild(send);
 
   var fine = el("div", "gba-fine");
-  fine.appendChild(document.createTextNode("Answers are written by AI and can be wrong. Please don't share VINs or personal details. Your question is sent to our assistant service to answer it; see the "));
+  fine.appendChild(el("strong", "", "This chat is for questions about Glovebox, on this website only. The app has no chat and sends no questions anywhere."));
+  fine.appendChild(document.createTextNode(" Answers are written by AI and can be wrong. Please don't share VINs or personal details. Your question is sent to our assistant service to answer it; see the "));
   var pl = el("a", "", "privacy policy");
   pl.href = "privacy.html";
   fine.appendChild(pl);
